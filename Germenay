@@ -1,0 +1,19 @@
+[
+    {
+        "question": "What does a red triangle with a black symbol indicate in Germany?",
+        "options": [
+            "No entry",
+            "Yield",
+            "Speed limit",
+            "No parking"
+        ],
+        "correctAnswer": 1,
+        "explanation": "In Germany, a red triangle with a black symbol is a yield sign, requiring drivers to give way to oncoming traffic."
+    },
+    {
+        "question": "What is the general speed limit on German autobahns without signs?",
+        "options": ["100 km/h", "120 km/h", "130 km/h", "No limit"],
+        "correctAnswer": 3,
+        "explanation": "German autobahns have no general speed limit unless otherwise posted, though 130 km/h is recommended."
+    }
+]
